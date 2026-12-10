@@ -1,0 +1,6 @@
+{
+  "name": "Ehliyetim",
+  "description": "B sınıfı ehliyet e-sınavına hazırlık ve 3D araç parçaları öğrenme uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

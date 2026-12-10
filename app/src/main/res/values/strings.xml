@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ehliyetim</string>
+    <string name="tab_home">Ana Sayfa</string>
+    <string name="tab_questions">Sorular</string>
+    <string name="tab_exam">Sınav</string>
+    <string name="tab_garage">Garaj</string>
+    <string name="tab_settings">Ayarlar</string>
+    <string name="home_greeting">Merhaba 👋</string>
+    <string name="home_quick_start">Hızlı Başla</string>
+    <string name="home_recent_exams">Son Sınavlar</string>
+    <string name="home_streak_title">Çalışma Serisi</string>
+    <string name="exam_start_cta">E-Sınavı Başlat</string>
+    <string name="exam_finish_cta">Sınavı Bitir</string>
+    <string name="garage_add_model">Model Ekle</string>
+    <string name="garage_part_quiz">Parça Quiz</string>
+    <string name="settings_backup_note">Not: Yedekleme dosyası sorular, cevap geçmişi, sınav sonuçları ve 3D parça eşleşmelerini içerir; büyük 3D model (.glb/.gltf) dosyaları hariçtir.</string>
+</resources>
